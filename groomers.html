@@ -6,6 +6,7 @@
   <title>Our Master Groomers | Paw & Care</title>
   <meta name="description" content="Meet our certified master pet groomers. Over 10+ years of expert handling, feline spa specialists, doodle styling sculptors, and anxious pet care experts.">
   
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/dark-mode.css">
@@ -28,12 +29,22 @@
             <a href="home-2.html" class="dropdown-item">Home Style 2</a>
           </div>
         </div>
+        <a href="about.html" class="nav-link">About</a>
         <a href="services.html" class="nav-link">Services</a>
         <a href="groomers.html" class="nav-link active">Groomers</a>
         <a href="gallery.html" class="nav-link">Gallery</a>
-        <a href="about.html" class="nav-link">About</a>
         <a href="contact.html" class="nav-link">Contact</a>
         <a href="dashboard.html" class="nav-link">Dashboard</a>
+
+        <!-- Mobile Actions (Hidden on Desktop) -->
+        <div class="mobile-menu-actions">
+          <div style="display: flex; gap: 12px; margin-bottom: 16px;">
+            <button class="icon-btn theme-toggle" title="Toggle Theme"><i class="fas fa-moon"></i></button>
+            <button class="icon-btn rtl-toggle" title="Toggle RTL"><i class="fas fa-globe"></i></button>
+          </div>
+          <a href="login.html" class="btn btn-outline btn-sm" style="width: 100%; justify-content: center; margin-bottom: 12px;">Login</a>
+          <a href="booking.html" class="btn btn-primary btn-sm" style="width: 100%; justify-content: center;">Book Now</a>
+        </div>
       </nav>
 
       <div class="header-actions">
@@ -41,15 +52,18 @@
         <button class="icon-btn rtl-toggle" title="Toggle RTL"><i class="fas fa-globe"></i></button>
         <a href="login.html" class="btn btn-outline btn-sm">Login</a>
         <a href="booking.html" class="btn btn-primary btn-sm">Book Now</a>
+        <button class="icon-btn mobile-toggle" title="Toggle Navigation" aria-label="Toggle Navigation" aria-expanded="false">
+          <i class="fas fa-bars"></i>
+        </button>
       </div>
     </div>
   </header>
 
-  <section style="padding: 80px 0 40px; background: var(--bg-surface); text-align: center;">
+  <section style="padding: 120px 0 100px; background: linear-gradient(rgba(18, 28, 23, 0.7), rgba(18, 28, 23, 0.7)), url('assets/images/scissoring_sculpting.png') center/cover no-repeat; text-align: center;">
     <div class="container" style="max-width: 720px;">
-      <span class="badge">Certified Master Stylists</span>
-      <h1 class="display-title" style="margin-top: 16px;">Passionate Pet Care Professionals</h1>
-      <p class="text-muted" style="font-size: 1.15rem; margin-top: 16px;">
+      <span class="badge" style="background: rgba(255,255,255,0.1); color: #fff; border: 1px solid rgba(255,255,255,0.2);">Certified Master Stylists</span>
+      <h1 class="display-title" style="margin-top: 16px; color: #ffffff;">Passionate Pet Care Professionals</h1>
+      <p style="font-size: 1.15rem; margin-top: 16px; color: rgba(255, 255, 255, 0.85);">
         Our team combines years of competitive grooming accolades, gentle animal psychology, and genuine love for your pets.
       </p>
     </div>
@@ -61,7 +75,7 @@
         <!-- Groomer 1 -->
         <div class="card groomer-card">
           <div class="groomer-photo">
-            <img src="assets/images/groomers/groomer_1.png" alt="Elena Rostova">
+            <img src="assets/images/groomer_elena.png" alt="Elena Rostova">
           </div>
           <h3>Elena Rostova</h3>
           <div class="groomer-role">Lead Master Stylist</div>
@@ -73,13 +87,13 @@
             <span class="chip">Scissor Cuts</span>
             <span class="chip">Fear-Free Certified</span>
           </div>
-          <a href="booking.html" class="btn btn-outline btn-sm" style="margin-top: 20px;">Book with Elena</a>
+          <a href="booking.html" class="btn btn-outline btn-sm" style="margin-top: auto;">Book with Elena</a>
         </div>
 
         <!-- Groomer 2 -->
         <div class="card groomer-card">
           <div class="groomer-photo">
-            <img src="assets/images/hero/salon_interior.png" alt="Marcus Vance">
+            <img src="assets/images/groomer_marcus.png" alt="Marcus Vance">
           </div>
           <h3>Marcus Vance</h3>
           <div class="groomer-role">Feline & Senior Pet Specialist</div>
@@ -91,13 +105,13 @@
             <span class="chip">Senior Dogs</span>
             <span class="chip">De-Shedding</span>
           </div>
-          <a href="booking.html" class="btn btn-outline btn-sm" style="margin-top: 20px;">Book with Marcus</a>
+          <a href="booking.html" class="btn btn-outline btn-sm" style="margin-top: auto;">Book with Marcus</a>
         </div>
 
         <!-- Groomer 3 -->
         <div class="card groomer-card">
           <div class="groomer-photo">
-            <img src="assets/images/hero/hero_pet.png" alt="Chloe Bennett">
+            <img src="assets/images/groomer_chloe.png" alt="Chloe Bennett">
           </div>
           <h3>Chloe Bennett</h3>
           <div class="groomer-role">Boutique Spa & Puppy Specialist</div>
@@ -109,7 +123,7 @@
             <span class="chip">Skin Hydrobath</span>
             <span class="chip">Paw Therapy</span>
           </div>
-          <a href="booking.html" class="btn btn-outline btn-sm" style="margin-top: 20px;">Book with Chloe</a>
+          <a href="booking.html" class="btn btn-outline btn-sm" style="margin-top: auto;">Book with Chloe</a>
         </div>
       </div>
     </div>

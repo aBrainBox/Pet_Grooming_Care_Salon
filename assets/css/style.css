@@ -646,6 +646,7 @@ h1, h2, h3, h4, h5, h6 {
 .service-meta {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 16px;
   margin-top: 16px;
   padding-top: 16px;
@@ -682,6 +683,12 @@ h1, h2, h3, h4, h5, h6 {
   border-radius: var(--radius-lg);
   padding: 40px 32px;
   position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.package-card .btn {
+  margin-top: auto;
 }
 
 .package-card.featured {
@@ -935,6 +942,18 @@ h1, h2, h3, h4, h5, h6 {
   box-shadow: 0 0 0 3px var(--color-primary-light);
 }
 
+.form-link {
+  color: var(--color-primary);
+  font-weight: 600;
+  transition: color var(--transition-fast), opacity var(--transition-fast), text-decoration var(--transition-fast);
+}
+
+.form-link:hover {
+  color: var(--color-primary-hover);
+  opacity: 0.9;
+  text-decoration: underline;
+}
+
 /* Date & Time Slot Grid */
 .slot-grid {
   display: grid;
@@ -1124,8 +1143,8 @@ h1, h2, h3, h4, h5, h6 {
 
 .footer-socials {
   display: flex;
-  gap: 12px;
-  font-size: 1.2rem;
+  gap: 16px;
+  font-size: 1.8rem;
   color: #A3B3AB;
 }
 
@@ -1156,11 +1175,13 @@ h1, h2, h3, h4, h5, h6 {
 
 .footer-links a {
   color: #A3B3AB;
-  transition: color var(--transition-fast);
+  display: inline-block;
+  transition: color var(--transition-fast), transform var(--transition-fast);
 }
 
 .footer-links a:hover {
   color: var(--color-primary);
+  transform: translateX(5px);
 }
 
 .footer-bottom {
@@ -1200,22 +1221,59 @@ h1, h2, h3, h4, h5, h6 {
   from { transform: translateX(100%); opacity: 0; }
   to { transform: translateX(0); opacity: 1; }
 }
+/* Responsive Breakpoints & Mobile Actions */
+.mobile-toggle {
+  display: none;
+}
+.mobile-menu-actions {
+  display: none;
+}
 
-/* Responsive Breakpoints */
 @media (max-width: 1024px) {
   .hero-grid { grid-template-columns: 1fr; gap: 40px; }
   .grid-3, .grid-4 { grid-template-columns: repeat(2, 1fr); }
+
+  /* Center the dangling 3rd card in tablet view */
+  .grid-3 > *:last-child:nth-child(3) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 16px);
+  }
   .dashboard-grid { grid-template-columns: 1fr; }
   .stat-widget-grid { grid-template-columns: repeat(2, 1fr); }
   .footer-grid { grid-template-columns: repeat(2, 1fr); }
-}
+  
+  .hero-content {
+    align-items: center;
+    text-align: center;
+  }
+  .hero-buttons {
+    justify-content: center;
+  }
+  .hero-stats {
+    justify-content: center;
+  }
 
-@media (max-width: 640px) {
-  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+  .badge-top-right {
+    right: 10px;
+    top: 20px;
+  }
+  
+  .badge-bottom-left {
+    left: 10px;
+    bottom: 20px;
+  }
+
+  /* Navbar in Hamburger Menu */
+  .mobile-toggle {
+    display: flex;
+  }
   .nav-menu { display: none; }
   .nav-menu.active {
     display: flex;
     flex-direction: column;
+    align-items: center;
+    gap: 16px;
     position: absolute;
     top: var(--header-height);
     left: 0;
@@ -1224,13 +1282,47 @@ h1, h2, h3, h4, h5, h6 {
     padding: 24px;
     border-bottom: 1px solid var(--border-light);
     box-shadow: var(--shadow-lg);
+    z-index: 1000;
+    max-height: calc(100vh - var(--header-height));
+    overflow-y: auto;
+  }
+
+  /* Hide regular header actions on mobile */
+  .header-actions .theme-toggle,
+  .header-actions .rtl-toggle,
+  .header-actions .btn {
+    display: none !important;
+  }
+
+  /* Show hamburger-internal mobile actions */
+  .mobile-menu-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border-light);
+  }
+
+  .mobile-menu-actions > div {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+  
+  /* Reset the dangling 3rd card width for mobile view */
+  .grid-3 > *:last-child:nth-child(3) {
+    grid-column: auto;
+    width: 100%;
   }
   .stat-widget-grid { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: 1fr; }
   .ba-container { aspect-ratio: 4/3; }
   .steps-bar { overflow-x: auto; padding-bottom: 10px; }
 }
-
 /* Accessibility Reduced Motion */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {

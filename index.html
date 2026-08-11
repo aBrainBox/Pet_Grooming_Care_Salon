@@ -9,10 +9,11 @@
   <!-- Open Graph / SEO -->
   <meta property="og:title" content="Paw & Care | World-Class Pet Grooming & Care Salon">
   <meta property="og:description" content="Gentle grooming, happier pets. Premium pet spa and boutique grooming studio.">
-  <meta property="og:image" content="assets/images/hero/hero_pet.png">
+  <meta property="og:image" content="assets/images/hero_pet.png">
   <meta property="og:type" content="website">
 
   <!-- Favicon / Fonts / Icons -->
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/dark-mode.css">
@@ -24,7 +25,7 @@
     "@context": "https://schema.org",
     "@type": "PetGrooming",
     "name": "Paw & Care Salon",
-    "image": "assets/images/hero/hero_pet.png",
+    "image": "assets/images/hero_pet.png",
     "telephone": "+1-800-555-PAWS",
     "address": {
       "@type": "PostalAddress",
@@ -56,12 +57,22 @@
             <a href="home-2.html" class="dropdown-item">Home Style 2</a>
           </div>
         </div>
+        <a href="about.html" class="nav-link">About</a>
         <a href="services.html" class="nav-link">Services</a>
         <a href="groomers.html" class="nav-link">Groomers</a>
         <a href="gallery.html" class="nav-link">Gallery</a>
-        <a href="about.html" class="nav-link">About</a>
         <a href="contact.html" class="nav-link">Contact</a>
         <a href="dashboard.html" class="nav-link">Dashboard</a>
+
+        <!-- Mobile Actions (Hidden on Desktop) -->
+        <div class="mobile-menu-actions">
+          <div style="display: flex; gap: 12px; margin-bottom: 16px;">
+            <button class="icon-btn theme-toggle" title="Toggle Light/Dark Theme" aria-label="Toggle Theme"><i class="fas fa-moon"></i></button>
+            <button class="icon-btn rtl-toggle" title="Toggle RTL Layout" aria-label="Toggle RTL"><i class="fas fa-globe"></i></button>
+          </div>
+          <a href="login.html" class="btn btn-outline btn-sm" style="width: 100%; justify-content: center; margin-bottom: 12px;">Login</a>
+          <a href="booking.html" class="btn btn-primary btn-sm" style="width: 100%; justify-content: center;">Book Now</a>
+        </div>
       </nav>
 
       <div class="header-actions">
@@ -73,6 +84,9 @@
         </button>
         <a href="login.html" class="btn btn-outline btn-sm">Login</a>
         <a href="booking.html" class="btn btn-primary btn-sm">Book Now</a>
+        <button class="icon-btn mobile-toggle" title="Toggle Navigation" aria-label="Toggle Navigation" aria-expanded="false">
+          <i class="fas fa-bars"></i>
+        </button>
       </div>
     </div>
   </header>
@@ -110,7 +124,7 @@
 
         <div class="hero-visual">
           <div class="hero-image-wrapper">
-            <img src="assets/images/hero/hero_pet.png" alt="Happy freshly groomed Golden Retriever dog in salon">
+            <img src="assets/images/hero_pet.png" alt="Happy freshly groomed Golden Retriever dog in salon">
           </div>
 
           <div class="floating-badge badge-top-right">
@@ -182,7 +196,7 @@
         <!-- Service Card 1 -->
         <div class="card service-card">
           <div class="service-card-img">
-            <img src="assets/images/hero/hero_pet.png" alt="Full Boutique Grooming">
+            <img src="assets/images/boutique_groom_service.png" alt="Full Boutique Grooming">
           </div>
           <div class="service-card-header">
             <h3 class="service-title">Full Boutique Groom</h3>
@@ -195,13 +209,13 @@
             <span><i class="far fa-clock"></i> 90–120 mins</span>
             <span><i class="fas fa-dog"></i> All Breeds</span>
           </div>
-          <a href="service-details.html" class="btn btn-outline btn-sm" style="margin-top: 20px;">View Details</a>
+          <a href="service-details.html" class="btn btn-outline btn-sm" style="margin-top: auto;">View Details</a>
         </div>
 
         <!-- Service Card 2 -->
         <div class="card service-card">
           <div class="service-card-img">
-            <img src="assets/images/hero/salon_interior.png" alt="Bath & Fluff Blow Dry">
+            <img src="assets/images/salon_interior.png" alt="Bath & Fluff Blow Dry">
           </div>
           <div class="service-card-header">
             <h3 class="service-title">Bath & Fluff Blow Dry</h3>
@@ -214,13 +228,13 @@
             <span><i class="far fa-clock"></i> 60 mins</span>
             <span><i class="fas fa-paw"></i> Dogs & Cats</span>
           </div>
-          <a href="service-details.html" class="btn btn-outline btn-sm" style="margin-top: 20px;">View Details</a>
+          <a href="service-details.html" class="btn btn-outline btn-sm" style="margin-top: auto;">View Details</a>
         </div>
 
         <!-- Service Card 3 -->
         <div class="card service-card">
           <div class="service-card-img">
-            <img src="assets/images/gallery/before_after_dog.png" alt="Puppy's First Groom">
+            <img src="assets/images/before_after_dog.png" alt="Puppy's First Groom">
           </div>
           <div class="service-card-header">
             <h3 class="service-title">Puppy's First Spa</h3>
@@ -233,7 +247,7 @@
             <span><i class="far fa-clock"></i> 45 mins</span>
             <span><i class="fas fa-bone"></i> Under 6 Mo</span>
           </div>
-          <a href="service-details.html" class="btn btn-outline btn-sm" style="margin-top: 20px;">View Details</a>
+          <a href="service-details.html" class="btn btn-outline btn-sm" style="margin-top: auto;">View Details</a>
         </div>
       </div>
 
@@ -270,7 +284,7 @@
 
         <!-- Medium Pets (Featured) -->
         <div class="card package-card featured">
-          <span class="badge" style="position: absolute; top: 20px; right: 20px; background: var(--color-primary); color: white;">Most Popular</span>
+          <span class="badge" style="position: absolute; top: -15px; left: 50%; transform: translateX(-50%); background: var(--color-primary); color: white;">Most Popular</span>
           <h3>Medium Companions</h3>
           <p style="color: #A3B3AB;">20 to 50 lbs (e.g. Corgi, Australian Shepherd)</p>
           <div class="price">$85 <span>/ visit</span></div>
@@ -303,6 +317,7 @@
   </section>
 
 
+
   <!-- Groomer Spotlight -->
   <section class="section-padding" style="background: var(--bg-surface);">
     <div class="container">
@@ -316,7 +331,7 @@
         <!-- Groomer 1 -->
         <div class="card groomer-card">
           <div class="groomer-photo">
-            <img src="assets/images/groomers/groomer_1.png" alt="Elena Rostova Master Pet Groomer">
+            <img src="assets/images/groomer_elena.png" alt="Elena Rostova Master Pet Groomer">
           </div>
           <h3>Elena Rostova</h3>
           <div class="groomer-role">Lead Master Stylist (12+ Yrs Exp)</div>
@@ -331,7 +346,7 @@
         <!-- Groomer 2 -->
         <div class="card groomer-card">
           <div class="groomer-photo">
-            <img src="assets/images/hero/salon_interior.png" alt="Marcus Vance Feline & Canine Specialist">
+            <img src="assets/images/groomer_marcus.png" alt="Marcus Vance Feline & Canine Specialist">
           </div>
           <h3>Marcus Vance</h3>
           <div class="groomer-role">Feline & Senior Pet Specialist</div>
@@ -346,7 +361,7 @@
         <!-- Groomer 3 -->
         <div class="card groomer-card">
           <div class="groomer-photo">
-            <img src="assets/images/hero/hero_pet.png" alt="Chloe Bennett Spa Stylist">
+            <img src="assets/images/groomer_chloe.png" alt="Chloe Bennett Spa Stylist">
           </div>
           <h3>Chloe Bennett</h3>
           <div class="groomer-role">Boutique Spa & Hygiene Expert</div>
@@ -374,14 +389,14 @@
       </div>
 
       <div class="grid grid-3">
-        <div class="card">
+        <div class="card" style="display: flex; flex-direction: column; height: 100%;">
           <div style="color:#F59E0B; margin-bottom: 12px;">
             <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
           </div>
           <p style="font-style: italic; color: var(--text-muted); margin-bottom: 20px;">
             "My rescue Golden Retriever used to tremble at groomers. Paw & Care completely changed that. Elena was so calm and gentle. Luna came home strutting like a supermodel!"
           </p>
-          <div style="display: flex; align-items: center; gap: 12px;">
+          <div style="margin-top: auto; display: flex; align-items: center; gap: 12px;">
             <div style="width: 44px; height: 44px; border-radius: 50%; background: var(--color-primary-light); color: var(--color-primary); display: flex; align-items: center; justify-content: center; font-weight: 700;">SR</div>
             <div>
               <strong style="display:block; font-size: 0.95rem;">Sarah Jenkins</strong>
@@ -390,14 +405,14 @@
           </div>
         </div>
 
-        <div class="card">
+        <div class="card" style="display: flex; flex-direction: column; height: 100%;">
           <div style="color:#F59E0B; margin-bottom: 12px;">
             <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
           </div>
           <p style="font-style: italic; color: var(--text-muted); margin-bottom: 20px;">
             "Finding a groomer who truly knows Persian cats is rare. Marcus handled Oliver with expert care. No stress, soft fur, and the salon smells heavenly!"
           </p>
-          <div style="display: flex; align-items: center; gap: 12px;">
+          <div style="margin-top: auto; display: flex; align-items: center; gap: 12px;">
             <div style="width: 44px; height: 44px; border-radius: 50%; background: var(--color-primary-light); color: var(--color-primary); display: flex; align-items: center; justify-content: center; font-weight: 700;">MD</div>
             <div>
               <strong style="display:block; font-size: 0.95rem;">Michael David</strong>
@@ -406,14 +421,14 @@
           </div>
         </div>
 
-        <div class="card">
+        <div class="card" style="display: flex; flex-direction: column; height: 100%;">
           <div style="color:#F59E0B; margin-bottom: 12px;">
             <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
           </div>
           <p style="font-style: italic; color: var(--text-muted); margin-bottom: 20px;">
             "The online booking workflow and dashboard are incredible! I love getting groomer update notes and being able to schedule visits in 2 clicks."
           </p>
-          <div style="display: flex; align-items: center; gap: 12px;">
+          <div style="margin-top: auto; display: flex; align-items: center; gap: 12px;">
             <div style="width: 44px; height: 44px; border-radius: 50%; background: var(--color-primary-light); color: var(--color-primary); display: flex; align-items: center; justify-content: center; font-weight: 700;">ET</div>
             <div>
               <strong style="display:block; font-size: 0.95rem;">Emily Turner</strong>

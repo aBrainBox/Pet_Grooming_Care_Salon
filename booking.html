@@ -6,6 +6,7 @@
   <title>Book an Appointment | Paw & Care Luxury Salon</title>
   <meta name="description" content="Book online for gentle pet grooming, spa treatments, and coat restoration. Multi-step online reservation system.">
   
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/dark-mode.css">
@@ -28,18 +29,30 @@
             <a href="home-2.html" class="dropdown-item">Home Style 2</a>
           </div>
         </div>
+        <a href="about.html" class="nav-link">About</a>
         <a href="services.html" class="nav-link">Services</a>
         <a href="groomers.html" class="nav-link">Groomers</a>
         <a href="gallery.html" class="nav-link">Gallery</a>
-        <a href="about.html" class="nav-link">About</a>
         <a href="contact.html" class="nav-link">Contact</a>
         <a href="dashboard.html" class="nav-link">Dashboard</a>
+
+        <!-- Mobile Actions (Hidden on Desktop) -->
+        <div class="mobile-menu-actions">
+          <div style="display: flex; gap: 12px; margin-bottom: 16px;">
+            <button class="icon-btn theme-toggle" title="Toggle Theme"><i class="fas fa-moon"></i></button>
+            <button class="icon-btn rtl-toggle" title="Toggle RTL"><i class="fas fa-globe"></i></button>
+          </div>
+          <a href="login.html" class="btn btn-outline btn-sm" style="width: 100%; justify-content: center;">Login</a>
+        </div>
       </nav>
 
       <div class="header-actions">
         <button class="icon-btn theme-toggle" title="Toggle Theme"><i class="fas fa-moon"></i></button>
         <button class="icon-btn rtl-toggle" title="Toggle RTL"><i class="fas fa-globe"></i></button>
-        <a href="dashboard.html" class="btn btn-outline btn-sm">My Dashboard</a>
+        <a href="login.html" class="btn btn-outline btn-sm">Login</a>
+        <button class="icon-btn mobile-toggle" title="Toggle Navigation" aria-label="Toggle Navigation" aria-expanded="false">
+          <i class="fas fa-bars"></i>
+        </button>
       </div>
     </div>
   </header>
@@ -262,73 +275,7 @@
     </div>
   </section>
 
-    <!-- Footer -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <div class="footer-logo">
-            <div class="logo-icon"><i class="fas fa-paw"></i></div>
-            <span>Paw & Care</span>
-          </div>
-          <p class="footer-desc">
-            A world-class boutique pet grooming studio dedicated to gentle handling, stress-free care, and editorial styling for dogs and cats.
-          </p>
-          <div class="footer-socials">
-            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
-            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
-          </div>
-        </div>
 
-        <div>
-          <h4 class="footer-title">Quick Links</h4>
-          <div class="footer-links">
-            <a href="index.html">Home</a>
-            <a href="services.html">Services & Packages</a>
-            <a href="groomers.html">Our Groomers</a>
-            <a href="gallery.html">Before & After Gallery</a>
-            <a href="about.html">About Our Salon</a>
-          </div>
-        </div>
-
-        <div>
-          <h4 class="footer-title">Customer Care</h4>
-          <div class="footer-links">
-            <a href="booking.html">Book Appointment</a>
-            <a href="dashboard.html">Customer Dashboard</a>
-            <a href="login.html">Login / Register</a>
-            <a href="contact.html">Contact Us</a>
-            <a href="coming-soon.html">VIP Subscription</a>
-          </div>
-        </div>
-
-        <div>
-          <h4 class="footer-title">Visit Our Salon</h4>
-          <p style="color: #A3B3AB; font-size: 0.9rem; line-height: 1.6; margin-bottom: 12px;">
-            <i class="fas fa-map-marker-alt" style="color: var(--color-primary); margin-right: 8px;"></i>
-            142 Luxury Pet Blvd, Beverly Hills, CA 90210
-          </p>
-          <p style="color: #A3B3AB; font-size: 0.9rem; margin-bottom: 8px;">
-            <i class="fas fa-phone" style="color: var(--color-primary); margin-right: 8px;"></i>
-            (800) 555-PAWS
-          </p>
-          <p style="color: #A3B3AB; font-size: 0.9rem;">
-            <i class="fas fa-clock" style="color: var(--color-primary); margin-right: 8px;"></i>
-            Mon–Sat: 8:00 AM – 6:00 PM
-          </p>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <p>&copy; 2026 Paw & Care Salon. All rights reserved.</p>
-        <div>
-          <a href="404.html" style="margin-right: 16px;">Privacy Policy</a>
-          <a href="404.html">Terms of Service</a>
-        </div>
-      </div>
-    </div>
-  </footer>
 
   <script src="assets/js/main.js"></script>
   <script src="assets/js/booking.js"></script>

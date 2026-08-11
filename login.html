@@ -6,6 +6,7 @@
   <title>Customer Login | Paw & Care</title>
   <meta name="description" content="Login to your Paw & Care customer account to view appointment status, grooming history, and manage pet profiles.">
   
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/dark-mode.css">
@@ -39,24 +40,47 @@
         <form id="loginForm" onsubmit="event.preventDefault(); showToast('Login successful! Redirecting...', 'success'); setTimeout(() => window.location.href='dashboard.html', 1000);">
           <div class="form-group">
             <label class="form-label" for="loginEmail">Email Address</label>
-            <input type="email" id="loginEmail" class="form-input" value="sarah@example.com" placeholder="yourname@domain.com" required>
-          </div>
-          <div class="form-group">
-            <div style="display: flex; justify-content: space-between; align-items: center;">
-              <label class="form-label" for="loginPassword">Password</label>
-              <a href="#" style="font-size: 0.8rem; color: var(--color-primary);">Forgot password?</a>
+            <div style="position: relative;">
+              <input type="email" id="loginEmail" class="form-input" value="sarah@example.com" placeholder="yourname@domain.com" style="padding-left: 44px;" required>
+              <i class="fas fa-envelope" style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--text-light);"></i>
             </div>
-            <input type="password" id="loginPassword" class="form-input" value="••••••••" placeholder="••••••••" required>
           </div>
-          <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 24px;">
-            <input type="checkbox" id="rememberMe" checked>
-            <label for="rememberMe" style="font-size: 0.875rem; color: var(--text-muted);">Remember me on this browser</label>
+          <div class="form-group" style="margin-bottom: 16px;">
+            <label class="form-label" for="loginPassword">Password</label>
+            <div style="position: relative;">
+              <input type="password" id="loginPassword" class="form-input" value="••••••••" placeholder="••••••••" style="padding-left: 44px; padding-right: 44px;" required>
+              <i class="fas fa-lock" style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--text-light);"></i>
+              <i class="fas fa-eye toggle-password" style="position: absolute; right: 16px; top: 50%; transform: translateY(-50%); cursor: pointer; color: var(--text-light);"></i>
+            </div>
+          </div>
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 24px; flex-wrap: nowrap;">
+            <div style="display: flex; align-items: center; gap: 8px;">
+              <input type="checkbox" id="rememberMe" checked>
+              <label for="rememberMe" style="font-size: 0.875rem; color: var(--text-muted); cursor: pointer;">Remember me</label>
+            </div>
+            <a href="#" class="form-link" style="font-size: 0.85rem; white-space: nowrap;">Forgot password?</a>
           </div>
           <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">Sign In</button>
         </form>
 
+        <div style="margin-top: 24px; text-align: center;">
+          <div style="display: flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 16px;">
+            <div style="flex: 1; height: 1px; background: var(--border-color);"></div>
+            <span style="font-size: 0.8rem; color: var(--text-light); text-transform: uppercase;">Or continue with</span>
+            <div style="flex: 1; height: 1px; background: var(--border-color);"></div>
+          </div>
+          <div style="display: flex; justify-content: center; gap: 16px;">
+            <a href="#" class="btn btn-outline" style="flex: 1; justify-content: center; padding: 10px 16px; border-radius: var(--radius-md); border-color: var(--border-color); color: var(--text-main);">
+              <i class="fab fa-google" style="color: #DB4437; margin-right: 8px;"></i> Google
+            </a>
+            <a href="#" class="btn btn-outline" style="flex: 1; justify-content: center; padding: 10px 16px; border-radius: var(--radius-md); border-color: var(--border-color); color: var(--text-main);">
+              <i class="fab fa-apple" style="color: #000000; margin-right: 8px;"></i> Apple
+            </a>
+          </div>
+        </div>
+
         <p class="text-center text-muted" style="margin-top: 24px; font-size: 0.9rem;">
-          Don't have an account? <a href="register.html" style="color: var(--color-primary); font-weight:600;">Register Now</a>
+          Don't have an account? <a href="register.html" class="form-link">Register Now</a>
         </p>
       </div>
     </div>

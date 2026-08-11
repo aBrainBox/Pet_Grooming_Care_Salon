@@ -6,6 +6,7 @@
   <title>Customer Registration | Paw & Care</title>
   <meta name="description" content="Register for a new Paw & Care account to enjoy easy pet grooming bookings, invoice history, and personal pet profiles.">
   
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/dark-mode.css">
@@ -38,24 +39,41 @@
         <form id="registerForm" onsubmit="event.preventDefault(); showToast('Account created successfully! Welcome to Paw & Care.', 'success'); setTimeout(() => window.location.href='dashboard.html', 1200);">
           <div class="form-group">
             <label class="form-label" for="regFullName">Full Name *</label>
-            <input type="text" id="regFullName" class="form-input" placeholder="e.g. Sarah Jenkins" required>
+            <div style="position: relative;">
+              <input type="text" id="regFullName" class="form-input" placeholder="e.g. Sarah Jenkins" style="padding-left: 44px;" required>
+              <i class="fas fa-user" style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--text-light);"></i>
+            </div>
           </div>
           <div class="form-group">
             <label class="form-label" for="regEmail">Email Address *</label>
-            <input type="email" id="regEmail" class="form-input" placeholder="sarah@example.com" required>
+            <div style="position: relative;">
+              <input type="email" id="regEmail" class="form-input" placeholder="sarah@example.com" style="padding-left: 44px;" required>
+              <i class="fas fa-envelope" style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--text-light);"></i>
+            </div>
           </div>
           <div class="form-group">
             <label class="form-label" for="regPhone">Phone Number *</label>
-            <input type="tel" id="regPhone" class="form-input" placeholder="(555) 019-2834" required>
+            <div style="position: relative;">
+              <input type="tel" id="regPhone" class="form-input" placeholder="(555) 019-2834" style="padding-left: 44px;" required>
+              <i class="fas fa-phone" style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--text-light);"></i>
+            </div>
           </div>
           <div class="grid grid-2">
             <div class="form-group">
               <label class="form-label" for="regPassword">Password *</label>
-              <input type="password" id="regPassword" class="form-input" placeholder="••••••••" required>
+              <div style="position: relative;">
+                <input type="password" id="regPassword" class="form-input" placeholder="••••••••" style="padding-left: 44px; padding-right: 44px;" required>
+                <i class="fas fa-lock" style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--text-light);"></i>
+                <i class="fas fa-eye toggle-password" style="position: absolute; right: 16px; top: 50%; transform: translateY(-50%); cursor: pointer; color: var(--text-light);"></i>
+              </div>
             </div>
             <div class="form-group">
               <label class="form-label" for="regConfirmPassword">Confirm Password *</label>
-              <input type="password" id="regConfirmPassword" class="form-input" placeholder="••••••••" required>
+              <div style="position: relative;">
+                <input type="password" id="regConfirmPassword" class="form-input" placeholder="••••••••" style="padding-left: 44px; padding-right: 44px;" required>
+                <i class="fas fa-lock" style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--text-light);"></i>
+                <i class="fas fa-eye toggle-password" style="position: absolute; right: 16px; top: 50%; transform: translateY(-50%); cursor: pointer; color: var(--text-light);"></i>
+              </div>
             </div>
           </div>
 
@@ -67,11 +85,34 @@
             </div>
           </div>
 
+          <div style="display: flex; align-items: flex-start; gap: 8px; margin-bottom: 24px;">
+            <input type="checkbox" id="termsCheck" required style="margin-top: 4px;">
+            <label for="termsCheck" style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.4;">
+              I agree to the <a href="404.html" class="form-link" style="text-decoration: underline;">Terms & Conditions</a> and <a href="404.html" class="form-link" style="text-decoration: underline;">Privacy Policy</a>.
+            </label>
+          </div>
+
           <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">Complete Registration</button>
         </form>
 
+        <div style="margin-top: 24px; text-align: center;">
+          <div style="display: flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 16px;">
+            <div style="flex: 1; height: 1px; background: var(--border-color);"></div>
+            <span style="font-size: 0.8rem; color: var(--text-light); text-transform: uppercase;">Or register with</span>
+            <div style="flex: 1; height: 1px; background: var(--border-color);"></div>
+          </div>
+          <div style="display: flex; justify-content: center; gap: 16px;">
+            <a href="#" class="btn btn-outline" style="flex: 1; justify-content: center; padding: 10px 16px; border-radius: var(--radius-md); border-color: var(--border-color); color: var(--text-main);">
+              <i class="fab fa-google" style="color: #DB4437; margin-right: 8px;"></i> Google
+            </a>
+            <a href="#" class="btn btn-outline" style="flex: 1; justify-content: center; padding: 10px 16px; border-radius: var(--radius-md); border-color: var(--border-color); color: var(--text-main);">
+              <i class="fab fa-apple" style="color: #000000; margin-right: 8px;"></i> Apple
+            </a>
+          </div>
+        </div>
+
         <p class="text-center text-muted" style="margin-top: 24px; font-size: 0.9rem;">
-          Already have an account? <a href="login.html" style="color: var(--color-primary); font-weight:600;">Sign In</a>
+          Already have an account? <a href="login.html" class="form-link">Sign In</a>
         </p>
       </div>
     </div>

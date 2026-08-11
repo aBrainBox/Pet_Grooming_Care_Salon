@@ -6,6 +6,7 @@
   <title>5 Secrets to Managing Double-Coated Breeds | Paw & Care Journal</title>
   <meta name="description" content="Learn expert coat maintenance tips for Golden Retrievers, Huskies, and Shepherds from certified master groomers at Paw & Care.">
   
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/dark-mode.css">
@@ -28,18 +29,31 @@
             <a href="home-2.html" class="dropdown-item">Home Style 2</a>
           </div>
         </div>
+        <a href="about.html" class="nav-link">About</a>
         <a href="services.html" class="nav-link">Services</a>
         <a href="groomers.html" class="nav-link">Groomers</a>
         <a href="gallery.html" class="nav-link">Gallery</a>
-        <a href="about.html" class="nav-link">About</a>
         <a href="contact.html" class="nav-link">Contact</a>
         <a href="dashboard.html" class="nav-link">Dashboard</a>
+
+        <!-- Mobile Actions (Hidden on Desktop) -->
+        <div class="mobile-menu-actions">
+          <div style="display: flex; gap: 12px; margin-bottom: 16px;">
+            <button class="icon-btn theme-toggle" title="Toggle Theme"><i class="fas fa-moon"></i></button>
+            <button class="icon-btn rtl-toggle" title="Toggle RTL"><i class="fas fa-globe"></i></button>
+          </div>
+          <a href="login.html" class="btn btn-outline btn-sm" style="width: 100%; justify-content: center; margin-bottom: 12px;">Login</a>
+          <a href="booking.html" class="btn btn-primary btn-sm" style="width: 100%; justify-content: center;">Book Now</a>
+        </div>
       </nav>
 
       <div class="header-actions">
         <button class="icon-btn theme-toggle" title="Toggle Theme"><i class="fas fa-moon"></i></button>
         <button class="icon-btn rtl-toggle" title="Toggle RTL"><i class="fas fa-globe"></i></button>
         <a href="booking.html" class="btn btn-primary btn-sm">Book Grooming</a>
+        <button class="icon-btn mobile-toggle" title="Toggle Navigation" aria-label="Toggle Navigation" aria-expanded="false">
+          <i class="fas fa-bars"></i>
+        </button>
       </div>
     </div>
   </header>
@@ -58,7 +72,7 @@
       </div>
 
       <div class="hero-image-wrapper" style="aspect-ratio: 16/9; margin-bottom: 36px;">
-        <img src="assets/images/hero/hero_pet.png" alt="Golden Retriever undergoing coat hydrobath">
+        <img src="assets/images/hero_pet.png" alt="Golden Retriever undergoing coat hydrobath">
       </div>
 
       <div style="font-size: 1.1rem; line-height: 1.8; color: var(--text-main); display: flex; flex-direction: column; gap: 24px;">

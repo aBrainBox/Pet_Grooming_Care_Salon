@@ -6,6 +6,7 @@
   <title>Premium Grooming Experience | Paw & Care</title>
   <meta name="description" content="Welcome to Paw & Care's signature experience. Interactive breed customizers, customized membership plans, and world-class stress-free grooming.">
   
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/dark-mode.css">
@@ -348,14 +349,10 @@
     /* Section 6: FAQ & Quick Form */
     .faq-grid {
       display: grid;
-      grid-template-columns: 1.2fr 1fr;
+      grid-template-columns: 1fr;
       gap: 40px;
-    }
-
-    @media (max-width: 900px) {
-      .faq-grid {
-        grid-template-columns: 1fr;
-      }
+      max-width: 800px;
+      margin: 0 auto;
     }
 
     .faq-accordion {
@@ -467,12 +464,22 @@
             <a href="home-2.html" class="dropdown-item active">Home Style 2</a>
           </div>
         </div>
+        <a href="about.html" class="nav-link">About</a>
         <a href="services.html" class="nav-link">Services</a>
         <a href="groomers.html" class="nav-link">Groomers</a>
         <a href="gallery.html" class="nav-link">Gallery</a>
-        <a href="about.html" class="nav-link">About</a>
         <a href="contact.html" class="nav-link">Contact</a>
         <a href="dashboard.html" class="nav-link">Dashboard</a>
+
+        <!-- Mobile Actions (Hidden on Desktop) -->
+        <div class="mobile-menu-actions">
+          <div style="display: flex; gap: 12px; margin-bottom: 16px;">
+            <button class="icon-btn theme-toggle" title="Toggle Light/Dark Theme" aria-label="Toggle Theme"><i class="fas fa-moon"></i></button>
+            <button class="icon-btn rtl-toggle" title="Toggle RTL Layout" aria-label="Toggle RTL"><i class="fas fa-globe"></i></button>
+          </div>
+          <a href="login.html" class="btn btn-outline btn-sm" style="width: 100%; justify-content: center; margin-bottom: 12px;">Login</a>
+          <a href="booking.html" class="btn btn-primary btn-sm" style="width: 100%; justify-content: center;">Book Now</a>
+        </div>
       </nav>
 
       <div class="header-actions">
@@ -484,12 +491,15 @@
         </button>
         <a href="login.html" class="btn btn-outline btn-sm">Login</a>
         <a href="booking.html" class="btn btn-primary btn-sm">Book Now</a>
+        <button class="icon-btn mobile-toggle" title="Toggle Navigation" aria-label="Toggle Navigation" aria-expanded="false">
+          <i class="fas fa-bars"></i>
+        </button>
       </div>
     </div>
   </header>
 
   <!-- Section 1: Glassmorphic Hero -->
-  <section class="hero-centered">
+  <section class="hero-centered" style="background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('assets/images/home2_hero_bg.png') center/cover no-repeat;">
     <div class="container">
       <div class="glass-card">
         <span class="badge" style="margin-bottom: 20px;"><i class="fas fa-sparkles"></i> The Future of Pet Grooming</span>
@@ -648,7 +658,7 @@
             </ul>
           </div>
           <div>
-            <img src="assets/images/hero/hero_pet.png" alt="Pet welcome assessment" style="border-radius: var(--radius-lg); height: 280px; width: 100%;">
+            <img src="assets/images/coat_analysis.png" alt="Pet welcome assessment" style="border-radius: var(--radius-lg); height: 280px; width: 100%; object-fit: cover;">
           </div>
         </div>
       </div>
@@ -666,7 +676,7 @@
             </ul>
           </div>
           <div>
-            <img src="assets/images/hero/salon_interior.png" alt="Pet wash bath" style="border-radius: var(--radius-lg); height: 280px; width: 100%;">
+            <img src="assets/images/hydrobath_wash.png" alt="Pet wash bath" style="border-radius: var(--radius-lg); height: 280px; width: 100%; object-fit: cover;">
           </div>
         </div>
       </div>
@@ -684,7 +694,7 @@
             </ul>
           </div>
           <div>
-            <img src="assets/images/gallery/before_after_dog.png" alt="Bespoke pet styling" style="border-radius: var(--radius-lg); height: 280px; width: 100%;">
+            <img src="assets/images/scissoring_sculpting.png" alt="Bespoke pet styling" style="border-radius: var(--radius-lg); height: 280px; width: 100%; object-fit: cover;">
           </div>
         </div>
       </div>
@@ -702,7 +712,7 @@
             </ul>
           </div>
           <div>
-            <img src="assets/images/hero/hero_pet.png" alt="Scent treat bandana" style="border-radius: var(--radius-lg); height: 280px; width: 100%;">
+            <img src="assets/images/aroma_treat.png" alt="Scent treat bandana" style="border-radius: var(--radius-lg); height: 280px; width: 100%; object-fit: cover;">
           </div>
         </div>
       </div>

@@ -45,7 +45,6 @@ Pet_Grooming_Care_Salon/
 │   │   ├── booking.js       # Booking Wizard Logic
 │   │   └── dashboard.js     # Dashboard State Manager
 │   └── images/              # High-Res WebP / PNG Assets
-├── pages/                   # Mirrored Directory Structure
 ├── documentation/
 │   └── user-guide.md        # Customization Guide
 └── README.md

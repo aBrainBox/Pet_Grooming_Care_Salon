@@ -6,6 +6,7 @@
   <title>About Us | Paw & Care Luxury Grooming Salon</title>
   <meta name="description" content="Discover our story, mission, and gentle pet-first grooming philosophy. Certified groomers, surgical-grade hygiene, and luxury spa comfort.">
   
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/dark-mode.css">
@@ -29,12 +30,22 @@
             <a href="home-2.html" class="dropdown-item">Home Style 2</a>
           </div>
         </div>
+        <a href="about.html" class="nav-link active">About</a>
         <a href="services.html" class="nav-link">Services</a>
         <a href="groomers.html" class="nav-link">Groomers</a>
         <a href="gallery.html" class="nav-link">Gallery</a>
-        <a href="about.html" class="nav-link active">About</a>
         <a href="contact.html" class="nav-link">Contact</a>
         <a href="dashboard.html" class="nav-link">Dashboard</a>
+
+        <!-- Mobile Actions (Hidden on Desktop) -->
+        <div class="mobile-menu-actions">
+          <div style="display: flex; gap: 12px; margin-bottom: 16px;">
+            <button class="icon-btn theme-toggle" title="Toggle Theme"><i class="fas fa-moon"></i></button>
+            <button class="icon-btn rtl-toggle" title="Toggle RTL"><i class="fas fa-globe"></i></button>
+          </div>
+          <a href="login.html" class="btn btn-outline btn-sm" style="width: 100%; justify-content: center; margin-bottom: 12px;">Login</a>
+          <a href="booking.html" class="btn btn-primary btn-sm" style="width: 100%; justify-content: center;">Book Now</a>
+        </div>
       </nav>
 
       <div class="header-actions">
@@ -42,16 +53,19 @@
         <button class="icon-btn rtl-toggle" title="Toggle RTL"><i class="fas fa-globe"></i></button>
         <a href="login.html" class="btn btn-outline btn-sm">Login</a>
         <a href="booking.html" class="btn btn-primary btn-sm">Book Now</a>
+        <button class="icon-btn mobile-toggle" title="Toggle Navigation" aria-label="Toggle Navigation" aria-expanded="false">
+          <i class="fas fa-bars"></i>
+        </button>
       </div>
     </div>
   </header>
 
   <!-- Subhero Header -->
-  <section style="padding: 80px 0 40px; background: var(--bg-surface); text-align: center;">
+  <section style="padding: 120px 0 80px; background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('assets/images/about_hero_bg.png') center/cover no-repeat; text-align: center;">
     <div class="container" style="max-width: 720px;">
-      <span class="badge">Our Heritage & Story</span>
-      <h1 class="display-title" style="margin-top: 16px;">Where Modern Design Meets Gentle Care</h1>
-      <p class="text-muted" style="font-size: 1.15rem; margin-top: 16px;">
+      <span class="badge" style="background: rgba(255, 255, 255, 0.1); border-color: rgba(255, 255, 255, 0.2); color: white;">Our Heritage & Story</span>
+      <h1 class="display-title" style="margin-top: 16px; color: white;">Where Modern Design Meets Gentle Care</h1>
+      <p style="font-size: 1.15rem; margin-top: 16px; color: rgba(255, 255, 255, 0.85); line-height: 1.6;">
         Founded on the belief that pet grooming should be a calming, therapeutic experience rather than a stressful chore.
       </p>
     </div>
@@ -92,7 +106,7 @@
 
         <div style="position: relative;">
           <div class="hero-image-wrapper" style="aspect-ratio: 4/5;">
-            <img src="assets/images/hero/salon_interior.png" alt="Paw & Care luxury salon interior">
+            <img src="assets/images/salon_interior.png" alt="Paw & Care luxury salon interior">
           </div>
         </div>
       </div>
@@ -221,7 +235,7 @@
       <div class="grid grid-2" style="align-items: center; gap: 60px;">
         <div style="position: relative;">
           <div class="hero-image-wrapper" style="aspect-ratio: 4/3;">
-            <img src="assets/images/hero/hero_pet.png" alt="Surgical-grade hygiene sterilization">
+            <img src="assets/images/quiet_facilities.png" alt="Surgical-grade hygiene sterilization" style="width: 100%; height: 100%; object-fit: cover;">
           </div>
         </div>
 

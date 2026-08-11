@@ -10,6 +10,8 @@ document.addEventListener('DOMContentLoaded', () => {
   initBeforeAfterSliders();
   initScrollAnimations();
   initModals();
+  initGalleryFilters();
+  initPasswordToggle();
 });
 
 /* Theme Switcher (Light / Dark) */
@@ -202,4 +204,62 @@ function showToast(message, type = 'success') {
     toast.style.transform = 'translateY(10px)';
     setTimeout(() => toast.remove(), 300);
   }, 3500);
+}
+
+/* Gallery Filtering System */
+function initGalleryFilters() {
+  const filterBtns = document.querySelectorAll('.gallery-filters .tab-btn');
+  const items = document.querySelectorAll('.gallery-grid .gallery-item');
+
+  if (!filterBtns.length || !items.length) return;
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      // Set active state on tab buttons
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      const filterValue = btn.getAttribute('data-filter');
+
+      items.forEach(item => {
+        const categories = item.getAttribute('data-category').split(' ');
+        if (filterValue === 'all' || categories.includes(filterValue)) {
+          item.style.display = 'block';
+          // Small delay for fade transition
+          setTimeout(() => {
+            item.style.opacity = '1';
+            item.style.transform = 'scale(1)';
+          }, 50);
+        } else {
+          item.style.opacity = '0';
+          item.style.transform = 'scale(0.8)';
+          setTimeout(() => {
+            item.style.display = 'none';
+          }, 300);
+        }
+      });
+    });
+  });
+}
+
+/* Password Visibility Toggle */
+function initPasswordToggle() {
+  const toggleBtns = document.querySelectorAll('.toggle-password');
+  
+  toggleBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const input = btn.closest('div').querySelector('input');
+      if (!input) return;
+      
+      if (input.type === 'password') {
+        input.type = 'text';
+        btn.classList.remove('fa-eye');
+        btn.classList.add('fa-eye-slash');
+      } else {
+        input.type = 'password';
+        btn.classList.remove('fa-eye-slash');
+        btn.classList.add('fa-eye');
+      }
+    });
+  });
 }
