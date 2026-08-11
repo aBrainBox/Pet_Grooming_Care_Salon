@@ -1,0 +1,74 @@
+/* ==========================================================================
+   PAW & CARE — DARK MODE OVERRIDES
+   Rich dark aesthetic with deep forest charcoal surfaces and high contrast
+   ========================================================================== */
+
+[data-theme="dark"], body.dark-mode {
+  --bg-main: #121916;
+  --bg-surface: #1B2420;
+  --bg-subtle: #232F2A;
+  --bg-card: #1B2420;
+  --border-color: #2D3E37;
+  --border-light: #25332D;
+  
+  --text-main: #F4ECE1;
+  --text-muted: #A3B3AB;
+  --text-light: #7A8C84;
+  
+  --color-primary: #DC7B5F;
+  --color-primary-hover: #C86D51;
+  --color-primary-light: rgba(220, 123, 95, 0.15);
+  
+  --color-secondary: #2C3C35;
+  --color-secondary-hover: #384C43;
+  --color-accent: #1B2420;
+  --color-accent-warm: #232F2A;
+  
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.4);
+  --shadow-hover: 0 24px 48px rgba(220, 123, 95, 0.2);
+}
+
+[data-theme="dark"] .site-header {
+  background-color: rgba(18, 25, 22, 0.92);
+  border-bottom-color: var(--border-color);
+}
+
+[data-theme="dark"] .trust-strip {
+  background: var(--bg-surface);
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .trust-icon {
+  background: var(--bg-subtle);
+  color: var(--color-primary);
+}
+
+[data-theme="dark"] .form-input, 
+[data-theme="dark"] .form-select, 
+[data-theme="dark"] .form-textarea {
+  background-color: var(--bg-subtle);
+  color: var(--text-main);
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .data-table th {
+  background-color: var(--bg-subtle);
+  color: var(--text-muted);
+}
+
+[data-theme="dark"] .icon-btn {
+  background-color: var(--bg-subtle);
+  color: var(--text-main);
+}
+
+[data-theme="dark"] .icon-btn:hover {
+  background-color: var(--border-color);
+}
+
+[data-theme="dark"] .logo,
+body.dark-mode .logo {
+  color: var(--text-main);
+}
+

@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book an Appointment | Paw & Care Luxury Salon</title>
+  <meta name="description" content="Book online for gentle pet grooming, spa treatments, and coat restoration. Multi-step online reservation system.">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dark-mode.css">
+  <link rel="stylesheet" href="assets/css/rtl.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><i class="fas fa-paw"></i></div>
+        <span>Paw & Care</span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <div class="dropdown">
+          <a href="#" class="nav-link dropdown-toggle" aria-haspopup="true" aria-expanded="false">Home <i class="fas fa-chevron-down dropdown-icon"></i></a>
+          <div class="dropdown-menu">
+            <a href="index.html" class="dropdown-item">Home Style 1</a>
+            <a href="home-2.html" class="dropdown-item">Home Style 2</a>
+          </div>
+        </div>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="groomers.html" class="nav-link">Groomers</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" title="Toggle Theme"><i class="fas fa-moon"></i></button>
+        <button class="icon-btn rtl-toggle" title="Toggle RTL"><i class="fas fa-globe"></i></button>
+        <a href="dashboard.html" class="btn btn-outline btn-sm">My Dashboard</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section-padding" style="padding-top: 40px;">
+    <div class="container" style="max-width: 900px;">
+      
+      <div class="text-center" style="margin-bottom: 40px;">
+        <span class="badge">Online Reservation</span>
+        <h1 class="section-title" style="margin-top: 12px;">Book Your Pet's Best Day</h1>
+        <p class="text-muted">Select pet details, service package, groomer preference, and appointment slot.</p>
+      </div>
+
+      <div class="booking-wizard-card" id="bookingWizard">
+        
+        <!-- Progress Steps Bar -->
+        <div class="steps-bar">
+          <div class="step-item active" data-step="1">
+            <div class="step-num">1</div>
+            <span class="step-title">Pet Type</span>
+          </div>
+          <div class="step-item" data-step="2">
+            <div class="step-num">2</div>
+            <span class="step-title">Pet Details</span>
+          </div>
+          <div class="step-item" data-step="3">
+            <div class="step-num">3</div>
+            <span class="step-title">Services</span>
+          </div>
+          <div class="step-item" data-step="4">
+            <div class="step-num">4</div>
+            <span class="step-title">Groomer</span>
+          </div>
+          <div class="step-item" data-step="5">
+            <div class="step-num">5</div>
+            <span class="step-title">Date & Time</span>
+          </div>
+          <div class="step-item" data-step="6">
+            <div class="step-num">6</div>
+            <span class="step-title">Owner Info</span>
+          </div>
+          <div class="step-item" data-step="7">
+            <div class="step-num">7</div>
+            <span class="step-title">Confirm</span>
+          </div>
+        </div>
+
+        <!-- Step 1: Pet Type -->
+        <div class="wizard-step" id="step1">
+          <h3 style="margin-bottom: 20px;" class="text-center">Select Your Pet Type</h3>
+          <div class="grid grid-3">
+            <div class="card pet-type-card selected text-center" data-type="Dog" style="cursor: pointer;">
+              <i class="fas fa-dog" style="font-size: 3rem; color: var(--color-primary); margin-bottom: 12px;"></i>
+              <h3>Dog</h3>
+              <p class="text-muted" style="font-size: 0.85rem;">Canine grooming & spa</p>
+            </div>
+            <div class="card pet-type-card text-center" data-type="Cat" style="cursor: pointer;">
+              <i class="fas fa-cat" style="font-size: 3rem; color: var(--color-primary); margin-bottom: 12px;"></i>
+              <h3>Cat</h3>
+              <p class="text-muted" style="font-size: 0.85rem;">Feline gentle spa care</p>
+            </div>
+            <div class="card pet-type-card text-center" data-type="Other" style="cursor: pointer;">
+              <i class="fas fa-paw" style="font-size: 3rem; color: var(--color-primary); margin-bottom: 12px;"></i>
+              <h3>Other Pet</h3>
+              <p class="text-muted" style="font-size: 0.85rem;">Rabbit / Special care</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 2: Pet Information -->
+        <div class="wizard-step" id="step2" style="display: none;">
+          <h3 style="margin-bottom: 20px;">Tell Us About Your Pet</h3>
+          <div class="grid grid-2">
+            <div class="form-group">
+              <label class="form-label" for="bookingPetName">Pet Name *</label>
+              <input type="text" id="bookingPetName" class="form-input" placeholder="e.g. Luna" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bookingPetBreed">Breed *</label>
+              <input type="text" id="bookingPetBreed" class="form-input" placeholder="e.g. Golden Retriever, Poodle, Persian">
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bookingPetSize">Pet Weight / Size</label>
+              <select id="bookingPetSize" class="form-select">
+                <option>Small (Under 20 lbs)</option>
+                <option selected>Medium (20-50 lbs)</option>
+                <option>Large (50+ lbs)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bookingCoatType">Coat Type</label>
+              <select id="bookingCoatType" class="form-select">
+                <option>Double Coat</option>
+                <option>Curly / Poodle Coat</option>
+                <option>Short Hair</option>
+                <option>Longhair / Silky</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 3: Select Service & Addons -->
+        <div class="wizard-step" id="step3" style="display: none;">
+          <h3 style="margin-bottom: 20px;">Select Grooming Package</h3>
+          <div class="grid grid-2" style="margin-bottom: 24px;">
+            <div class="card service-select-card selected" data-id="full-groom" data-price="85" style="cursor: pointer;">
+              <div class="service-card-header">
+                <h4 class="service-title">Full Boutique Groom</h4>
+                <span class="service-price">$85</span>
+              </div>
+              <p class="text-muted" style="font-size: 0.85rem;">Full haircut, hydrobath, facial treatment, nail filing, ear flush.</p>
+            </div>
+            <div class="card service-select-card" data-id="bath-fluff" data-price="55" style="cursor: pointer;">
+              <div class="service-card-header">
+                <h4 class="service-title">Bath & Fluff Blow Dry</h4>
+                <span class="service-price">$55</span>
+              </div>
+              <p class="text-muted" style="font-size: 0.85rem;">Organic bath massage, hand blow dry, sanitary trim, pad shaving.</p>
+            </div>
+          </div>
+
+          <h4 style="margin-bottom: 12px;">Recommended Add-on Spa Care:</h4>
+          <div style="display: flex; flex-direction: column; gap: 10px;">
+            <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;">
+              <input type="checkbox" class="addon-checkbox" data-name="Organic Blueberry Facial" data-price="15">
+              <span>Organic Blueberry Facial Spa (+$15)</span>
+            </label>
+            <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;">
+              <input type="checkbox" class="addon-checkbox" data-name="Teeth Brushing & Breath Spray" data-price="15">
+              <span>Teeth Brushing & Herbal Breath Spray (+$15)</span>
+            </label>
+            <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;">
+              <input type="checkbox" class="addon-checkbox" data-name="Soothing Paw Balm Massage" data-price="10">
+              <span>Nourishing Paw Balm & Pad Seal (+$10)</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Step 4: Select Groomer -->
+        <div class="wizard-step" id="step4" style="display: none;">
+          <h3 style="margin-bottom: 20px;">Select Groomer Preference</h3>
+          <div class="grid grid-3">
+            <div class="card groomer-select-card selected" data-name="Elena Rostova (Master Stylist)" style="cursor: pointer; text-align: center;">
+              <i class="fas fa-user-check" style="font-size: 2rem; color: var(--color-primary); margin-bottom: 8px;"></i>
+              <h4>Elena Rostova</h4>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Lead Master Stylist</span>
+            </div>
+            <div class="card groomer-select-card" data-name="Marcus Vance (Feline & Senior)" style="cursor: pointer; text-align: center;">
+              <i class="fas fa-user-check" style="font-size: 2rem; color: var(--color-primary); margin-bottom: 8px;"></i>
+              <h4>Marcus Vance</h4>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Cat & Senior Specialist</span>
+            </div>
+            <div class="card groomer-select-card" data-name="Chloe Bennett (Puppy & Spa)" style="cursor: pointer; text-align: center;">
+              <i class="fas fa-user-check" style="font-size: 2rem; color: var(--color-primary); margin-bottom: 8px;"></i>
+              <h4>Chloe Bennett</h4>
+              <span style="font-size: 0.8rem; color: var(--text-muted);">Puppy & Spa Expert</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 5: Select Date & Time -->
+        <div class="wizard-step" id="step5" style="display: none;">
+          <h3 style="margin-bottom: 20px;">Select Appointment Date & Time</h3>
+          <div class="form-group">
+            <label class="form-label" for="bookingDateInput">Choose Date</label>
+            <input type="date" id="bookingDateInput" class="form-input" value="2026-08-15">
+          </div>
+
+          <label class="form-label" style="margin-top: 16px;">Available Time Slots</label>
+          <div class="slot-grid">
+            <div class="slot-btn selected">09:00 AM</div>
+            <div class="slot-btn">10:30 AM</div>
+            <div class="slot-btn">01:00 PM</div>
+            <div class="slot-btn">02:30 PM</div>
+            <div class="slot-btn">04:00 PM</div>
+          </div>
+        </div>
+
+        <!-- Step 6: Customer Details -->
+        <div class="wizard-step" id="step6" style="display: none;">
+          <h3 style="margin-bottom: 20px;">Your Contact Details</h3>
+          <div class="grid grid-2">
+            <div class="form-group">
+              <label class="form-label" for="bookingOwnerName">Full Name *</label>
+              <input type="text" id="bookingOwnerName" class="form-input" placeholder="e.g. Sarah Jenkins" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bookingOwnerEmail">Email Address *</label>
+              <input type="email" id="bookingOwnerEmail" class="form-input" placeholder="sarah@example.com" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bookingOwnerPhone">Phone Number *</label>
+              <input type="tel" id="bookingOwnerPhone" class="form-input" placeholder="(555) 019-2834" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bookingNotes">Special Grooming Instructions</label>
+              <input type="text" id="bookingNotes" class="form-input" placeholder="e.g. Sensitive ears, extra gentle dry">
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 7: Confirmation -->
+        <div class="wizard-step" id="step7" style="display: none;">
+          <h3 style="margin-bottom: 20px;" class="text-center">Review & Confirm Appointment</h3>
+          <div id="bookingSummaryDetails">
+            <!-- Dynamic JSON rendering -->
+          </div>
+        </div>
+
+        <!-- Controls Footers -->
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border-light);">
+          <button class="btn btn-outline" id="prevStepBtn" style="visibility: hidden;">Back</button>
+          <div>
+            <span style="font-weight: 600; margin-right: 16px;">Estimated Total: <span id="wizardTotalAmount" style="color: var(--color-primary); font-size: 1.3rem;">$85</span></span>
+            <button class="btn btn-primary" id="nextStepBtn">Continue</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+    <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">
+            <div class="logo-icon"><i class="fas fa-paw"></i></div>
+            <span>Paw & Care</span>
+          </div>
+          <p class="footer-desc">
+            A world-class boutique pet grooming studio dedicated to gentle handling, stress-free care, and editorial styling for dogs and cats.
+          </p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services & Packages</a>
+            <a href="groomers.html">Our Groomers</a>
+            <a href="gallery.html">Before & After Gallery</a>
+            <a href="about.html">About Our Salon</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Customer Care</h4>
+          <div class="footer-links">
+            <a href="booking.html">Book Appointment</a>
+            <a href="dashboard.html">Customer Dashboard</a>
+            <a href="login.html">Login / Register</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="coming-soon.html">VIP Subscription</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Visit Our Salon</h4>
+          <p style="color: #A3B3AB; font-size: 0.9rem; line-height: 1.6; margin-bottom: 12px;">
+            <i class="fas fa-map-marker-alt" style="color: var(--color-primary); margin-right: 8px;"></i>
+            142 Luxury Pet Blvd, Beverly Hills, CA 90210
+          </p>
+          <p style="color: #A3B3AB; font-size: 0.9rem; margin-bottom: 8px;">
+            <i class="fas fa-phone" style="color: var(--color-primary); margin-right: 8px;"></i>
+            (800) 555-PAWS
+          </p>
+          <p style="color: #A3B3AB; font-size: 0.9rem;">
+            <i class="fas fa-clock" style="color: var(--color-primary); margin-right: 8px;"></i>
+            Mon–Sat: 8:00 AM – 6:00 PM
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Paw & Care Salon. All rights reserved.</p>
+        <div>
+          <a href="404.html" style="margin-right: 16px;">Privacy Policy</a>
+          <a href="404.html">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/booking.js"></script>
+</body>
+</html>

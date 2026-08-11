@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grooming Services & Spa Treatments | Paw & Care</title>
+  <meta name="description" content="Explore our boutique grooming services for dogs and cats: full grooms, coat baths, deshedding treatments, puppy orientations, nail care, and spa treatments.">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dark-mode.css">
+  <link rel="stylesheet" href="assets/css/rtl.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><i class="fas fa-paw"></i></div>
+        <span>Paw & Care</span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <div class="dropdown">
+          <a href="#" class="nav-link dropdown-toggle" aria-haspopup="true" aria-expanded="false">Home <i class="fas fa-chevron-down dropdown-icon"></i></a>
+          <div class="dropdown-menu">
+            <a href="index.html" class="dropdown-item">Home Style 1</a>
+            <a href="home-2.html" class="dropdown-item">Home Style 2</a>
+          </div>
+        </div>
+        <a href="services.html" class="nav-link active">Services</a>
+        <a href="groomers.html" class="nav-link">Groomers</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" title="Toggle Theme"><i class="fas fa-moon"></i></button>
+        <button class="icon-btn rtl-toggle" title="Toggle RTL"><i class="fas fa-globe"></i></button>
+        <a href="login.html" class="btn btn-outline btn-sm">Login</a>
+        <a href="booking.html" class="btn btn-primary btn-sm">Book Now</a>
+      </div>
+    </div>
+  </header>
+
+  <section style="padding: 80px 0 40px; background: var(--bg-surface); text-align: center;">
+    <div class="container" style="max-width: 720px;">
+      <span class="badge">Boutique Services</span>
+      <h1 class="display-title" style="margin-top: 16px;">Tailored Care For Every Pet</h1>
+      <p class="text-muted" style="font-size: 1.15rem; margin-top: 16px;">
+        Choose from our signature grooming packages, calming coat restorative baths, and luxury spa treatments.
+      </p>
+    </div>
+  </section>
+
+  <!-- Category Filter Buttons -->
+  <section class="section-padding" style="padding-top: 40px;">
+    <div class="container">
+      <div style="display: flex; justify-content: center; gap: 12px; margin-bottom: 48px; flex-wrap: wrap;">
+        <button class="tab-btn active">All Services</button>
+        <button class="tab-btn">Full Grooming</button>
+        <button class="tab-btn">Bath & Coat Care</button>
+        <button class="tab-btn">Hygiene Care</button>
+        <button class="tab-btn">Spa & Add-ons</button>
+      </div>
+
+      <div class="grid grid-3">
+        <!-- Service 1 -->
+        <div class="card service-card">
+          <div class="service-card-img">
+            <img src="assets/images/hero/hero_pet.png" alt="Full Boutique Groom">
+          </div>
+          <div class="service-card-header">
+            <h3 class="service-title">Full Boutique Groom</h3>
+            <span class="service-price">$85+</span>
+          </div>
+          <p class="text-muted" style="font-size: 0.95rem; margin-bottom: 16px;">
+            Head-to-tail styling, warm organic bath, blueberry facial, sanitary trimming, ear cleaning, pad shaving, and custom scissor coat clip.
+          </p>
+          <div class="service-meta">
+            <span><i class="far fa-clock"></i> 90–120 mins</span>
+            <span><i class="fas fa-dog"></i> Dogs & Cats</span>
+          </div>
+          <a href="service-details.html" class="btn btn-outline btn-sm" style="margin-top: 20px;">View Full Details</a>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="card service-card">
+          <div class="service-card-img">
+            <img src="assets/images/hero/salon_interior.png" alt="Bath & Fluff Blow Dry">
+          </div>
+          <div class="service-card-header">
+            <h3 class="service-title">Bath & Fluff Blow Dry</h3>
+            <span class="service-price">$55+</span>
+          </div>
+          <p class="text-muted" style="font-size: 0.95rem; margin-bottom: 16px;">
+            Organic shampoo hydrobath, coat massage conditioning, high-velocity hand blow dry, ear flush, and thorough coat brush-out.
+          </p>
+          <div class="service-meta">
+            <span><i class="far fa-clock"></i> 60 mins</span>
+            <span><i class="fas fa-paw"></i> All Pets</span>
+          </div>
+          <a href="service-details.html" class="btn btn-outline btn-sm" style="margin-top: 20px;">View Full Details</a>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="card service-card">
+          <div class="service-card-img">
+            <img src="assets/images/gallery/before_after_dog.png" alt="Royal Cat Spa">
+          </div>
+          <div class="service-card-header">
+            <h3 class="service-title">Royal Cat Spa & Trim</h3>
+            <span class="service-price">$80+</span>
+          </div>
+          <p class="text-muted" style="font-size: 0.95rem; margin-bottom: 16px;">
+            Calming feline dry/wet bath, lion cut or sanitary trim, coat de-shedding, nail caps application, and gentle eye cleaning.
+          </p>
+          <div class="service-meta">
+            <span><i class="far fa-clock"></i> 75 mins</span>
+            <span><i class="fas fa-cat"></i> Cats Only</span>
+          </div>
+          <a href="service-details.html" class="btn btn-outline btn-sm" style="margin-top: 20px;">View Full Details</a>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="card service-card">
+          <div class="service-card-img">
+            <img src="assets/images/groomers/groomer_1.png" alt="Undercoat De-Shedding">
+          </div>
+          <div class="service-card-header">
+            <h3 class="service-title">Deep Coat De-Shedding</h3>
+            <span class="service-price">$45+</span>
+          </div>
+          <p class="text-muted" style="font-size: 0.95rem; margin-bottom: 16px;">
+            Specialized furminator rake treatment, fur releasing shampoo, blow out, removing up to 90% of loose undercoat shedding.
+          </p>
+          <div class="service-meta">
+            <span><i class="far fa-clock"></i> 45 mins</span>
+            <span><i class="fas fa-dog"></i> Heavy Shedders</span>
+          </div>
+          <a href="service-details.html" class="btn btn-outline btn-sm" style="margin-top: 20px;">View Full Details</a>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="card service-card">
+          <div class="service-card-img">
+            <img src="assets/images/hero/hero_pet.png" alt="Nail Trimming & Paw Spa">
+          </div>
+          <div class="service-card-header">
+            <h3 class="service-title">Nail Trimming & Paw Care</h3>
+            <span class="service-price">$25</span>
+          </div>
+          <p class="text-muted" style="font-size: 0.95rem; margin-bottom: 16px;">
+            Smooth nail grinding, pad hair shaving, organic coconut paw balm massage, and protective paw pad seal application.
+          </p>
+          <div class="service-meta">
+            <span><i class="far fa-clock"></i> 20 mins</span>
+            <span><i class="fas fa-paw"></i> All Breeds</span>
+          </div>
+          <a href="service-details.html" class="btn btn-outline btn-sm" style="margin-top: 20px;">View Full Details</a>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="card service-card">
+          <div class="service-card-img">
+            <img src="assets/images/hero/salon_interior.png" alt="Aromatherapy Spa Bath">
+          </div>
+          <div class="service-card-header">
+            <h3 class="service-title">Lavender Spa Aromatherapy</h3>
+            <span class="service-price">$35+</span>
+          </div>
+          <p class="text-muted" style="font-size: 0.95rem; margin-bottom: 16px;">
+            Essential oil infused relaxing hydro bath, soothing coat wrap, skin moisture restoration, and calming lavender spritz.
+          </p>
+          <div class="service-meta">
+            <span><i class="far fa-clock"></i> 30 mins</span>
+            <span><i class="fas fa-sparkles"></i> Add-on Care</span>
+          </div>
+          <a href="service-details.html" class="btn btn-outline btn-sm" style="margin-top: 20px;">View Full Details</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+    <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">
+            <div class="logo-icon"><i class="fas fa-paw"></i></div>
+            <span>Paw & Care</span>
+          </div>
+          <p class="footer-desc">
+            A world-class boutique pet grooming studio dedicated to gentle handling, stress-free care, and editorial styling for dogs and cats.
+          </p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services & Packages</a>
+            <a href="groomers.html">Our Groomers</a>
+            <a href="gallery.html">Before & After Gallery</a>
+            <a href="about.html">About Our Salon</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Customer Care</h4>
+          <div class="footer-links">
+            <a href="booking.html">Book Appointment</a>
+            <a href="dashboard.html">Customer Dashboard</a>
+            <a href="login.html">Login / Register</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="coming-soon.html">VIP Subscription</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Visit Our Salon</h4>
+          <p style="color: #A3B3AB; font-size: 0.9rem; line-height: 1.6; margin-bottom: 12px;">
+            <i class="fas fa-map-marker-alt" style="color: var(--color-primary); margin-right: 8px;"></i>
+            142 Luxury Pet Blvd, Beverly Hills, CA 90210
+          </p>
+          <p style="color: #A3B3AB; font-size: 0.9rem; margin-bottom: 8px;">
+            <i class="fas fa-phone" style="color: var(--color-primary); margin-right: 8px;"></i>
+            (800) 555-PAWS
+          </p>
+          <p style="color: #A3B3AB; font-size: 0.9rem;">
+            <i class="fas fa-clock" style="color: var(--color-primary); margin-right: 8px;"></i>
+            Mon–Sat: 8:00 AM – 6:00 PM
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Paw & Care Salon. All rights reserved.</p>
+        <div>
+          <a href="404.html" style="margin-right: 16px;">Privacy Policy</a>
+          <a href="404.html">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

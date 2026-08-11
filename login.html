@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Login | Paw & Care</title>
+  <meta name="description" content="Login to your Paw & Care customer account to view appointment status, grooming history, and manage pet profiles.">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dark-mode.css">
+  <link rel="stylesheet" href="assets/css/rtl.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="index.html" class="logo">
+        <div class="logo-icon"><i class="fas fa-paw"></i></div>
+        <span>Paw & Care</span>
+      </a>
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" title="Toggle Theme"><i class="fas fa-moon"></i></button>
+        <button class="icon-btn rtl-toggle" title="Toggle RTL"><i class="fas fa-globe"></i></button>
+        <a href="register.html" class="btn btn-outline btn-sm">Register Account</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section-padding" style="display: flex; align-items: center; justify-content: center; min-height: calc(100vh - var(--header-height) - 100px);">
+    <div class="container" style="max-width: 460px;">
+      <div class="card" style="padding: 40px;">
+        <div class="text-center" style="margin-bottom: 32px;">
+          <div class="logo-icon" style="margin: 0 auto 16px; width: 56px; height: 56px; font-size: 1.5rem;"><i class="fas fa-paw"></i></div>
+          <h2>Welcome Back</h2>
+          <p class="text-muted" style="font-size: 0.9rem;">Login to manage your appointments & pet profiles.</p>
+        </div>
+
+        <form id="loginForm" onsubmit="event.preventDefault(); showToast('Login successful! Redirecting...', 'success'); setTimeout(() => window.location.href='dashboard.html', 1000);">
+          <div class="form-group">
+            <label class="form-label" for="loginEmail">Email Address</label>
+            <input type="email" id="loginEmail" class="form-input" value="sarah@example.com" placeholder="yourname@domain.com" required>
+          </div>
+          <div class="form-group">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <label class="form-label" for="loginPassword">Password</label>
+              <a href="#" style="font-size: 0.8rem; color: var(--color-primary);">Forgot password?</a>
+            </div>
+            <input type="password" id="loginPassword" class="form-input" value="••••••••" placeholder="••••••••" required>
+          </div>
+          <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 24px;">
+            <input type="checkbox" id="rememberMe" checked>
+            <label for="rememberMe" style="font-size: 0.875rem; color: var(--text-muted);">Remember me on this browser</label>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg" style="width: 100%;">Sign In</button>
+        </form>
+
+        <p class="text-center text-muted" style="margin-top: 24px; font-size: 0.9rem;">
+          Don't have an account? <a href="register.html" style="color: var(--color-primary); font-weight:600;">Register Now</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

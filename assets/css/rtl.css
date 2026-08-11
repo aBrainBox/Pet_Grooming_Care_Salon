@@ -1,0 +1,88 @@
+/* ==========================================================================
+   PAW & CARE — RTL (RIGHT-TO-LEFT) STYLESHEET
+   Supports Arabic, Hebrew and RTL script layouts seamlessly
+   ========================================================================== */
+
+[dir="rtl"] body {
+  direction: rtl;
+  text-align: right;
+}
+
+[dir="rtl"] .header-container {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .nav-menu {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .hero-grid {
+  direction: rtl;
+}
+
+[dir="rtl"] .hero-buttons {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .trust-flex {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .trust-item {
+  flex-direction: row-reverse;
+  text-align: right;
+}
+
+[dir="rtl"] .badge-top-right {
+  right: auto;
+  left: -20px;
+}
+
+[dir="rtl"] .badge-bottom-left {
+  left: auto;
+  right: -30px;
+}
+
+[dir="rtl"] .data-table {
+  text-align: right;
+}
+
+[dir="rtl"] .dashboard-grid {
+  direction: rtl;
+}
+
+[dir="rtl"] .dash-link {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .toast-container {
+  right: auto;
+  left: 24px;
+}
+
+[dir="rtl"] .toast {
+  animation-name: slideInLeft;
+}
+
+@keyframes slideInLeft {
+  from { transform: translateX(-100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+[dir="rtl"] .footer-grid {
+  direction: rtl;
+}
+
+[dir="rtl"] .footer-bottom {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .ba-after {
+  right: 0;
+  left: auto;
+  border-right: none;
+  border-left: 3px solid var(--text-white);
+}
+
+[dir="rtl"] .ba-label-before { left: 20px; right: auto; }
+[dir="rtl"] .ba-label-after { right: 20px; left: auto; }
