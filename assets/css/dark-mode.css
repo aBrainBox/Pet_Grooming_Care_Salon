@@ -63,6 +63,10 @@
   color: var(--text-main);
 }
 
+[data-theme="dark"] .btn-social.apple i {
+  color: var(--text-main);
+}
+
 [data-theme="dark"] .icon-btn:hover {
   background-color: var(--border-color);
 }

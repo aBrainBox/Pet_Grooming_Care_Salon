@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="assets/css/dark-mode.css">
   <link rel="stylesheet" href="assets/css/rtl.css">
 </head>
-<body>
+<body id="registerPage">
 
   <header class="site-header">
     <div class="container header-container">
@@ -23,7 +23,6 @@
       <div class="header-actions">
         <button class="icon-btn theme-toggle" title="Toggle Theme"><i class="fas fa-moon"></i></button>
         <button class="icon-btn rtl-toggle" title="Toggle RTL"><i class="fas fa-globe"></i></button>
-        <a href="login.html" class="btn btn-outline btn-sm">Sign In</a>
       </div>
     </div>
   </header>
@@ -32,6 +31,7 @@
     <div class="container" style="max-width: 540px;">
       <div class="card" style="padding: 40px;">
         <div class="text-center" style="margin-bottom: 32px;">
+          <div class="logo-icon" style="margin: 0 auto 16px; width: 56px; height: 56px; font-size: 1.5rem;"><i class="fas fa-paw"></i></div>
           <h2>Create Your Account</h2>
           <p class="text-muted" style="font-size: 0.9rem;">Join Paw & Care for online bookings & pet care tracking.</p>
         </div>
@@ -58,28 +58,26 @@
               <i class="fas fa-phone" style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--text-light);"></i>
             </div>
           </div>
-          <div class="grid grid-2">
-            <div class="form-group">
-              <label class="form-label" for="regPassword">Password *</label>
-              <div style="position: relative;">
-                <input type="password" id="regPassword" class="form-input" placeholder="••••••••" style="padding-left: 44px; padding-right: 44px;" required>
-                <i class="fas fa-lock" style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--text-light);"></i>
-                <i class="fas fa-eye toggle-password" style="position: absolute; right: 16px; top: 50%; transform: translateY(-50%); cursor: pointer; color: var(--text-light);"></i>
-              </div>
+          <div class="form-group">
+            <label class="form-label" for="regPassword">Password *</label>
+            <div style="position: relative;">
+              <input type="password" id="regPassword" class="form-input" placeholder="••••••••" style="padding-left: 44px; padding-right: 44px;" required>
+              <i class="fas fa-lock" style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--text-light);"></i>
+              <i class="fas fa-eye toggle-password" style="position: absolute; right: 16px; top: 50%; transform: translateY(-50%); cursor: pointer; color: var(--text-light);"></i>
             </div>
-            <div class="form-group">
-              <label class="form-label" for="regConfirmPassword">Confirm Password *</label>
-              <div style="position: relative;">
-                <input type="password" id="regConfirmPassword" class="form-input" placeholder="••••••••" style="padding-left: 44px; padding-right: 44px;" required>
-                <i class="fas fa-lock" style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--text-light);"></i>
-                <i class="fas fa-eye toggle-password" style="position: absolute; right: 16px; top: 50%; transform: translateY(-50%); cursor: pointer; color: var(--text-light);"></i>
-              </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="regConfirmPassword">Confirm Password *</label>
+            <div style="position: relative;">
+              <input type="password" id="regConfirmPassword" class="form-input" placeholder="••••••••" style="padding-left: 44px; padding-right: 44px;" required>
+              <i class="fas fa-lock" style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--text-light);"></i>
+              <i class="fas fa-eye toggle-password" style="position: absolute; right: 16px; top: 50%; transform: translateY(-50%); cursor: pointer; color: var(--text-light);"></i>
             </div>
           </div>
 
           <div style="background: var(--bg-subtle); padding: 16px; border-radius: 12px; margin-bottom: 24px;">
             <h4 style="margin-bottom: 8px; font-size: 0.95rem; color: var(--color-primary);">Quick Pet Profile (Optional)</h4>
-            <div class="grid grid-2">
+            <div style="display: flex; flex-direction: column; gap: 12px;">
               <input type="text" class="form-input" placeholder="Pet Name (e.g. Luna)" style="background: white;">
               <input type="text" class="form-input" placeholder="Breed (e.g. Golden Retriever)" style="background: white;">
             </div>
@@ -102,11 +100,11 @@
             <div style="flex: 1; height: 1px; background: var(--border-color);"></div>
           </div>
           <div style="display: flex; justify-content: center; gap: 16px;">
-            <a href="#" class="btn btn-outline" style="flex: 1; justify-content: center; padding: 10px 16px; border-radius: var(--radius-md); border-color: var(--border-color); color: var(--text-main);">
-              <i class="fab fa-google" style="color: #DB4437; margin-right: 8px;"></i> Google
+            <a href="#" class="btn btn-outline btn-social google">
+              <i class="fab fa-google"></i> Google
             </a>
-            <a href="#" class="btn btn-outline" style="flex: 1; justify-content: center; padding: 10px 16px; border-radius: var(--radius-md); border-color: var(--border-color); color: var(--text-main);">
-              <i class="fab fa-apple" style="color: #000000; margin-right: 8px;"></i> Apple
+            <a href="#" class="btn btn-outline btn-social apple">
+              <i class="fab fa-apple"></i> Apple
             </a>
           </div>
         </div>

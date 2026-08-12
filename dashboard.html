@@ -27,7 +27,6 @@
       <div class="header-actions">
         <button class="icon-btn theme-toggle" title="Toggle Theme"><i class="fas fa-moon"></i></button>
         <button class="icon-btn rtl-toggle" title="Toggle RTL"><i class="fas fa-globe"></i></button>
-        <a href="index.html" class="btn btn-outline btn-sm">Sign Out</a>
       </div>
     </div>
   </header>
@@ -61,7 +60,7 @@
           <!-- TAB 1: OVERVIEW -->
           <div class="dashboard-tab-content" id="tab-overview" style="display: block;">
             
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px;">
+            <div class="dashboard-welcome-header">
               <div>
                 <h2>Welcome Back, Sarah! 🐾</h2>
                 <p class="text-muted" style="font-size: 0.95rem;">Here is your pet care summary and upcoming salon visits.</p>
@@ -106,7 +105,7 @@
 
             <!-- Upcoming Appointment Highlight -->
             <div class="card" style="margin-bottom: 32px; background: linear-gradient(135deg, var(--color-secondary) 0%, #121916 100%); color: white;">
-              <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+              <div class="dashboard-appointment-header">
                 <div>
                   <span class="badge" style="background: rgba(255,255,255,0.15); color: white;">Next Session Confirmed</span>
                   <h3 style="color: white; margin-top: 12px; margin-bottom: 8px;">Luna — Full Boutique Grooming</h3>
@@ -125,7 +124,7 @@
 
           <!-- TAB 2: MY PETS -->
           <div class="dashboard-tab-content" id="tab-pets" style="display: none;">
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px;">
+            <div class="dashboard-welcome-header">
               <h2>My Registered Pets</h2>
               <button class="btn btn-primary" data-modal="addPetModal"><i class="fas fa-plus"></i> Add New Pet</button>
             </div>

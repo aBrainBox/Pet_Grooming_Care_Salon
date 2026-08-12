@@ -65,6 +65,10 @@ function initRtlToggle() {
 function setDirection(dir) {
   document.documentElement.setAttribute('dir', dir);
   localStorage.setItem('paw_dir', dir);
+  const rtlBtns = document.querySelectorAll('.rtl-toggle');
+  rtlBtns.forEach(btn => {
+    btn.textContent = dir === 'rtl' ? 'LTR' : 'RTL';
+  });
 }
 
 /* Mobile Offcanvas Navigation */

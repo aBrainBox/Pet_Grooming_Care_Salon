@@ -8,28 +8,15 @@
   text-align: right;
 }
 
-[dir="rtl"] .header-container {
-  flex-direction: row-reverse;
-}
 
-[dir="rtl"] .nav-menu {
-  flex-direction: row-reverse;
-}
 
 [dir="rtl"] .hero-grid {
   direction: rtl;
 }
 
-[dir="rtl"] .hero-buttons {
-  flex-direction: row-reverse;
-}
 
-[dir="rtl"] .trust-flex {
-  flex-direction: row-reverse;
-}
 
 [dir="rtl"] .trust-item {
-  flex-direction: row-reverse;
   text-align: right;
 }
 
@@ -51,10 +38,6 @@
   direction: rtl;
 }
 
-[dir="rtl"] .dash-link {
-  flex-direction: row-reverse;
-}
-
 [dir="rtl"] .toast-container {
   right: auto;
   left: 24px;
@@ -71,10 +54,6 @@
 
 [dir="rtl"] .footer-grid {
   direction: rtl;
-}
-
-[dir="rtl"] .footer-bottom {
-  flex-direction: row-reverse;
 }
 
 [dir="rtl"] .ba-after {

@@ -97,6 +97,17 @@
     }
 
     /* Section 2: Signature Grid */
+    @media (max-width: 640px) {
+      .floating-elements {
+        flex-direction: column;
+        width: 100%;
+      }
+      .floating-card {
+        width: 100%;
+        justify-content: center;
+      }
+    }
+
     .sig-card {
       position: relative;
       overflow: hidden;
@@ -507,7 +518,7 @@
         <p style="font-size: 1.2rem; color: var(--text-muted); max-width: 720px; margin: 0 auto 36px; line-height: 1.7;">
           Experience an elevated grooming studio where stress-free spa therapies, skin restoration baths, and breed-specific custom styling unite to ensure your pet is happy, clean, and loved.
         </p>
-        <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
+        <div class="hero-buttons">
           <a href="booking.html" class="btn btn-primary btn-lg"><i class="fas fa-calendar-check"></i> Book Premium Care</a>
           <a href="#services-sig" class="btn btn-outline btn-lg">Signature Menu</a>
         </div>
