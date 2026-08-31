@@ -76,3 +76,63 @@ body.dark-mode .logo {
   color: var(--text-main);
 }
 
+[data-theme="dark"] .dash-link:hover,
+[data-theme="dark"] .dash-link.active {
+  color: var(--color-primary);
+}
+
+[data-theme="dark"] .upcoming-highlight-card {
+  background: linear-gradient(135deg, var(--color-secondary) 0%, #121916 100%);
+  color: var(--text-white);
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .upcoming-highlight-card h3 {
+  color: var(--text-white);
+}
+
+[data-theme="dark"] .upcoming-highlight-card .badge {
+  background: rgba(255, 255, 255, 0.15);
+  color: var(--text-white);
+}
+
+[data-theme="dark"] .upcoming-highlight-card p {
+  color: #A3B3AB;
+}
+
+/* Dark Mode Footer Overrides */
+[data-theme="dark"] .site-footer {
+  background: var(--color-secondary);
+  color: var(--text-white);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+[data-theme="dark"] .footer-logo {
+  color: var(--text-white);
+}
+
+[data-theme="dark"] .footer-desc {
+  color: #A3B3AB;
+}
+
+[data-theme="dark"] .footer-socials {
+  color: #A3B3AB;
+}
+
+[data-theme="dark"] .footer-title {
+  color: var(--text-white);
+}
+
+[data-theme="dark"] .footer-links a {
+  color: #A3B3AB;
+}
+
+[data-theme="dark"] .footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: #84948D;
+}
+
+[data-theme="dark"] .site-footer p {
+  color: #A3B3AB !important;
+}
+

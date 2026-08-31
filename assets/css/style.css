@@ -491,7 +491,6 @@ h1, h2, h3, h4, h5, h6 {
   gap: 32px;
   margin-top: 20px;
   padding-top: 24px;
-  border-top: 1px solid var(--border-color);
 }
 
 .stat-item h4 {
@@ -680,6 +679,7 @@ h1, h2, h3, h4, h5, h6 {
   gap: 16px;
   margin-top: 16px;
   padding-top: 16px;
+  margin-bottom: 20px;
   border-top: 1px solid var(--border-light);
   font-size: 0.875rem;
   color: var(--text-muted);
@@ -864,6 +864,7 @@ h1, h2, h3, h4, h5, h6 {
   flex-wrap: wrap;
   margin-top: auto;
   padding-top: 12px;
+  margin-bottom: 20px;
 }
 
 .chip {
@@ -1095,7 +1096,7 @@ h1, h2, h3, h4, h5, h6 {
 
 .dash-link:hover, .dash-link.active {
   background: var(--color-primary-light);
-  color: var(--color-primary);
+  color: var(--color-secondary);
 }
 
 .stat-widget-grid {
@@ -1170,12 +1171,12 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Footer */
 .site-footer {
-  background: var(--color-secondary);
-  color: var(--text-white);
+  background: var(--bg-subtle);
+  color: var(--text-main);
   padding-top: 80px;
   padding-bottom: 40px;
   margin-top: auto;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 1px solid var(--border-color);
 }
 
 .footer-grid {
@@ -1186,7 +1187,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .footer-logo {
-  color: var(--text-white);
+  color: var(--color-secondary);
   font-family: var(--font-heading);
   font-size: 1.6rem;
   font-weight: 700;
@@ -1197,7 +1198,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .footer-desc {
-  color: #A3B3AB;
+  color: var(--text-muted);
   font-size: 0.95rem;
   margin-bottom: 24px;
 }
@@ -1206,7 +1207,7 @@ h1, h2, h3, h4, h5, h6 {
   display: flex;
   gap: 16px;
   font-size: 1.8rem;
-  color: #A3B3AB;
+  color: var(--text-muted);
 }
 
 .footer-socials a {
@@ -1220,9 +1221,8 @@ h1, h2, h3, h4, h5, h6 {
   transform: translateY(-3px);
 }
 
-
 .footer-title {
-  color: var(--text-white);
+  color: var(--color-secondary);
   font-size: 1.1rem;
   margin-bottom: 20px;
   font-family: var(--font-heading);
@@ -1235,7 +1235,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .footer-links a {
-  color: #A3B3AB;
+  color: var(--text-muted);
   display: inline-block;
   transition: color var(--transition-fast), transform var(--transition-fast);
 }
@@ -1247,12 +1247,16 @@ h1, h2, h3, h4, h5, h6 {
 
 .footer-bottom {
   padding-top: 32px;
-  border-top: 1px solid rgba(255,255,255,0.1);
+  border-top: 1px solid var(--border-color);
   display: flex;
   justify-content: space-between;
   align-items: center;
-  color: #84948D;
+  color: var(--text-light);
   font-size: 0.875rem;
+}
+
+.site-footer p {
+  color: var(--text-muted) !important;
 }
 
 /* Toast Notifications */
@@ -1386,6 +1390,11 @@ h1, h2, h3, h4, h5, h6 {
   }
   .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
   
+  .btn {
+    white-space: normal;
+    text-align: center;
+  }
+  
   /* Reset the dangling 3rd card width for mobile view */
   .grid-3 > *:last-child:nth-child(3) {
     grid-column: auto;
@@ -1456,6 +1465,85 @@ h1, h2, h3, h4, h5, h6 {
     grid-template-columns: 1fr;
   }
 }
+
+/* VIP Add-on Card Components */
+.addon-card {
+  padding: 24px;
+  background: var(--bg-main);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), border-color var(--transition-fast), background var(--transition-fast);
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.addon-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-md);
+  background: var(--bg-surface);
+}
+
+.addon-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.addon-price {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.addon-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+}
+
+.addon-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.addon-desc {
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+/* Upcoming Appointment Highlight Card */
+.upcoming-highlight-card {
+  margin-bottom: 32px;
+  background: linear-gradient(135deg, var(--color-primary-light) 0%, var(--bg-surface) 100%);
+  border: 1px solid var(--border-color);
+  color: var(--text-main);
+}
+
+.upcoming-highlight-card h3 {
+  color: var(--color-secondary);
+}
+
+.upcoming-highlight-card .badge {
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+.upcoming-highlight-card p {
+  color: var(--text-muted);
+}
+
 /* Accessibility Reduced Motion */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {

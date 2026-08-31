@@ -98,9 +98,10 @@ function initDashboardTabSwitching() {
 
   dashLinks.forEach(link => {
     link.addEventListener('click', (e) => {
-      e.preventDefault();
       const targetId = link.getAttribute('data-tab');
+      if (!targetId) return; // Allow normal navigation for non-tab links (like Logout)
 
+      e.preventDefault();
       dashLinks.forEach(l => l.classList.remove('active'));
       link.classList.add('active');
 
